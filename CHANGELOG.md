@@ -2,7 +2,7 @@
 
 What changed between releases, newest first. Bugs and their history are in ISSUES.md.
 
-## Unreleased
+## 1.1 - 2026-12-14
 
 ### Added
 
